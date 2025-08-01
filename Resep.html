@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="id">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Website Resep Mewah</title>
+		<link rel="stylesheet" href="style.css" />
+	</head>
+	<body>
+		<!-- Radio Mode -->
+		<div class="mode-switch">
+			<label>
+				<input
+					type="radio"
+					name="mode"
+					onchange="setTheme('light')"
+					checked
+				/>
+				Light Mode
+			</label>
+			<label>
+				<input type="radio" name="mode" onchange="setTheme('dark')" />
+				Night Mode
+			</label>
+		</div>
+
+		<!-- Loading Screen -->
+		<div id="loading">
+			<img src="P1.jpg" alt="Loading" />
+			<p>Memuat resep...</p>
+		</div>
+
+		<!-- Header -->
+		<header>RESEP JENIUS</header>
+
+		<!-- Konten Utama -->
+		<div class="container" id="mainContent">
+			<!-- Gambar dekoratif dari Pinterest -->
+			<div class="gambar-dekorasi">
+				<img src="P2.jpg" alt="Dekorasi Makanan" />
+			</div>
+
+			<div class="resep-card" onclick="bukaResep()">
+				<img src="P2.jpg" alt="Resep Ayam Geprek" />
+				<div class="judul-resep">Ayam Geprek</div>
+			</div>
+
+			<div class="notif">
+				Ingin menambahkan resep ke website ini? Silakan hubungi Admin
+				via WhatsApp:
+				<strong>+62 822-3169-0206</strong>
+			</div>
+		</div>
+
+		<!-- Halaman Detail -->
+		<div id="detailPage">
+			<h2>Ayam Geprek Ala Rumahan</h2>
+			<p>
+				<strong>● Sejarah:</strong> Ayam Geprek adalah hidangan populer
+				Indonesia...
+			</p>
+			<p><strong>• Bahan-Bahan Sambal Geprek:</strong></p>
+			<ul>
+				<li>10 cabe rawit</li>
+				<li>5 cabe merah</li>
+				<li>2 bawang putih</li>
+				<li>1/2 sdt garam</li>
+				<li>1/4 sdt gula pasir</li>
+				<li>1/4 sdt terasi</li>
+			</ul>
+			<p><strong>• Bahan Ayam Goreng:</strong></p>
+			<ul>
+				<li>500g ayam fillet</li>
+				<li>1/2 sdt garam</li>
+				<li>1/4 sdt merica bubuk</li>
+				<li>1/4 sdt kunyit bubuk</li>
+				<li>2 sdm tepung terigu</li>
+				<li>1 sdm tepung beras</li>
+				<li>1/2 sdm maizena</li>
+				<li>1/2 sdt baking powder</li>
+				<li>2 telur</li>
+				<li>Minyak & sambal geprek</li>
+			</ul>
+			<ol>
+				<li>Marinasi ayam</li>
+				<li>Balur & goreng</li>
+				<li>Ulek sambal & geprek ayam</li>
+			</ol>
+			<h3>AYAM GEPREK SIAP DISAJIKAN</h3>
+			<button class="back-button" onclick="kembaliKeHome()">
+				<span>Kembali</span>
+			</button>
+		</div>
+
+		<!-- Footer -->
+		<div class="footer">
+			&copy; 2025 Website Resep Jenius. All rights reserved.
+		</div>
+
+		<script src="script.js"></script>
+	</body>
+</html>
